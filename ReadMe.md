@@ -1,53 +1,130 @@
-    # TaskScheduler
-    #### Description:
-    Building an Advanced Task Scheduler with Notification Reminders
-In today's fast-paced world, effective task management is crucial. We live in an era where individuals juggle multiple responsibilities and commitments. To address this challenge, we've developed a sophisticated Python-based task scheduler that empowers users to add, remove, and list tasks with names and specific times. Moreover, it boasts a background scheduler that monitors scheduled tasks and sends timely notification reminders. In this comprehensive guide, we will explore the various facets of this application and discuss opportunities for further enhancement.
+# Task Scheduler 🗓️
 
-Task Management
-Adding Tasks
-Our task scheduler allows users to add tasks effortlessly. You can provide a task name and specify the exact time when it should be scheduled. Whether you're planning meetings, setting deadlines, or creating personal reminders, our scheduler provides the flexibility you need.
+A simple Python-based task scheduler that allows users to create, manage, and receive desktop notification reminders for scheduled tasks.
 
-Removing Tasks
-We understand that schedules can change. To accommodate these adjustments, our application permits users to remove tasks simply by specifying their names. This feature ensures that your task list remains organized and up-to-date, helping you stay in control of your responsibilities.
+## Features
 
-Listing Tasks
-For a comprehensive overview of your upcoming tasks, our scheduler offers a convenient option to list all scheduled tasks. This feature provides a snapshot of your agenda, allowing you to plan your day effectively.
+- **Add Tasks:** Create tasks with a name and a scheduled time.
+- **Remove Tasks:** Delete tasks by name.
+- **List Tasks:** Display all currently scheduled tasks.
+- **Task Reminders:** Receive desktop notifications when scheduled tasks are due.
+- **Simple Menu:** Manage tasks through an interactive command-line interface.
 
-Background Scheduler and Notification Reminders
-The true strength of our task scheduler lies in its background scheduling capabilities. It continuously checks the current time against the scheduled times for tasks. When a task's designated time arrives, the scheduler sends a notification reminder. This automation eliminates the need for manual monitoring and ensures that you never miss an important appointment or deadline.
+## Requirements
 
-Notification Reminders
-Our notification reminders are designed to keep you informed and on track. Whether you're working on your computer or on the move with your mobile device, our scheduler delivers reminders to ensure that you're always aware of your upcoming tasks.
+- Python 3.8 or later
+- pip
 
-Starting the Scheduler
-To activate the background scheduling feature, users simply need to select the "Start Scheduler" option. With a single click or command, the scheduler begins monitoring your tasks, guaranteeing that you receive timely reminders. This seamless integration allows you to focus on your work without worrying about keeping track of your schedule.
+## Installation
 
-User-Friendly Interface
-We've prioritized user convenience when designing our application. The interface is intuitive, making it easy for users to manage tasks, initiate the background scheduler, and exit the application.
+### 1. Clone the Repository
 
-Starting the Scheduler
-Selecting the "Start Scheduler" option is as straightforward as it gets. With a single action, you can automate your task management and receive timely reminders.
+```bash
+git clone https://github.com/KimiaBahari/Task-Scheduler-Project.git
+cd Task-Scheduler-Project
+```
 
-Quitting the Application
-We understand that time is valuable. When you need to exit the application quickly, choosing the "Quit" option ensures a smooth and prompt termination, enabling you to proceed with your day.
+### 2. Install Dependencies
 
-Opportunities for Enhancement
-While our task scheduler provides a solid foundation for effective task management, there are numerous opportunities for further enhancement. Here are some features that could take your task scheduling experience to the next level:
+```bash
+pip install -r Requirements.txt
+```
 
-Task Persistence
-Consider implementing task persistence, allowing users to save tasks to a file. This feature ensures that your tasks are accessible even if you close the application, providing long-term convenience and reliability.
+If you prefer, you can install the dependencies directly:
 
-Recurring Tasks
-For tasks that repeat regularly (e.g., daily stand-up meetings or monthly reports), consider adding support for recurring tasks. This feature allows users to set tasks to repeat at specified intervals, reducing manual input and enhancing efficiency.
+```bash
+pip install schedule plyer
+```
 
-Advanced Notification Options
-While our current notification system is effective, you can expand it by allowing users to choose their preferred notification methods. Options could include email notifications, SMS alerts, or integration with popular calendar applications.
+## Usage
 
-Task Categories and Prioritization
-To further enhance organization, consider implementing task categories and prioritization options. This enables users to categorize tasks based on projects, urgency, or importance, streamlining task management.
+Run the application:
 
-User Authentication
-For privacy and security, you could add user authentication features. This would enable users to log in and access their tasks securely from multiple devices, enhancing the portability and accessibility of your application.
+```bash
+python project.py
+```
 
-Conclusion
-In summary, our Python-based task scheduler is a powerful tool for managing tasks and appointments efficiently. Its user-friendly interface ensures a seamless task management experience, and the background scheduler with notification reminders keeps you on top of your commitments. While the core features are robust, the potential for improvement and expansion is substantial. Whether you're a busy professional, a student, or simply someone with a hectic schedule, our task scheduler can help you stay organized and maintain control of your daily tasks and responsibilities. Consider incorporating the enhancements mentioned above to tailor the application to your specific needs and preferences, further elevating your task management experience.
+The application displays the following menu:
+
+```text
+Task Scheduler App
+
+Menu:
+1. Add Task
+2. Remove Task
+3. List Tasks
+4. Start Scheduler
+5. Quit
+```
+
+### Available Operations
+
+| Option | Description |
+|---|---|
+| 1 | Add a new task |
+| 2 | Remove an existing task |
+| 3 | Display all scheduled tasks |
+| 4 | Start the scheduler |
+| 5 | Exit the application |
+
+### Adding a Task
+
+Enter a task name and its scheduled time in `HH:MM` format.
+
+Example:
+
+```text
+Enter task name: Study Python
+Enter task time: 18:30
+```
+
+### Starting the Scheduler
+
+Choose option `4` to start checking scheduled tasks.
+
+The application checks the current time every minute. When a task is due, it sends a desktop notification and removes that task from the active task list.
+
+**Note:** Tasks are stored in memory only. They are not saved when the application exits. Starting the scheduler also blocks the menu until the scheduler is interrupted.
+
+## Running Tests
+
+The project includes unit tests written with Python's built-in `unittest` framework.
+
+Run the tests using:
+
+```bash
+python Test.txt
+```
+
+## Project Structure
+
+```text
+Task-Scheduler-Project/
+│
+├── project.py
+├── Test.txt
+├── Requirements.txt
+└── README.md
+```
+
+## Future Improvements
+
+Possible future enhancements include:
+
+- Persistent task storage.
+- Recurring tasks.
+- Task priorities and categories.
+- Improved time input validation.
+- More flexible notification options.
+- A graphical user interface.
+
+## Technologies Used
+
+- Python
+- Plyer
+- Schedule
+- Unittest
+
+---
+
+*Built with Python 🐍*
