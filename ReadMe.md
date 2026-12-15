@@ -51,3 +51,122 @@ For privacy and security, you could add user authentication features. This would
 
 Conclusion
 In summary, our Python-based task scheduler is a powerful tool for managing tasks and appointments efficiently. Its user-friendly interface ensures a seamless task management experience, and the background scheduler with notification reminders keeps you on top of your commitments. While the core features are robust, the potential for improvement and expansion is substantial. Whether you're a busy professional, a student, or simply someone with a hectic schedule, our task scheduler can help you stay organized and maintain control of your daily tasks and responsibilities. Consider incorporating the enhancements mentioned above to tailor the application to your specific needs and preferences, further elevating your task management experience.
+
+## Installation
+
+Make sure Python 3.8 or later is installed.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/KimiaBahari/Task-Scheduler-Project.git
+cd Task-Scheduler-Project
+
+---
+
+## Installation
+
+### Prerequisites
+
+- Python 3.8 or later
+- pip (Python package installer)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/KimiaBahari/Task-Scheduler-Project.git
+cd Task-Scheduler-Project
+```
+
+### 2. Install Dependencies
+
+Install the required Python packages:
+
+```bash
+pip install plyer schedule
+```
+
+### 3. Run the Application
+
+Start the Task Scheduler:
+
+```bash
+python project.py
+```
+
+## Usage
+
+After launching the application, you'll see an interactive menu:
+
+```text
+Task Scheduler App
+
+Menu:
+1. Add Task
+2. Remove Task
+3. List Tasks
+4. Start Scheduler
+5. Quit
+```
+
+### Available Operations
+
+| Option | Description |
+|---|---|
+| 1. Add Task | Add a task with a name and scheduled time. |
+| 2. Remove Task | Remove an existing task by name. |
+| 3. List Tasks | Display all scheduled tasks. |
+| 4. Start Scheduler | Start monitoring tasks and sending reminders. |
+| 5. Quit | Exit the application. |
+
+### Adding a Task
+
+Enter a task name and its scheduled time using the `HH:MM` format.
+
+Example:
+
+```text
+Enter task name: Study Python
+Enter task time: 18:30
+```
+
+### Running the Scheduler
+
+Select option `4` to start the scheduler. The application checks scheduled tasks every minute and sends a desktop notification when a task is due.
+
+**Note:** Tasks are stored in memory and are not saved after the application exits. Starting the scheduler runs its monitoring loop until the process is interrupted.
+
+## Running Tests
+
+The project includes unit tests using Python's built-in `unittest` framework.
+
+Run the tests with:
+
+```bash
+python -m unittest
+```
+
+## Project Structure
+
+```text
+Task-Scheduler-Project/
+│
+├── project.py
+├── Test.txt
+├── Requirements.txt
+└── README.md
+```
+
+## Future Improvements
+
+Potential enhancements include:
+
+- Persistent task storage.
+- Recurring tasks.
+- Task priorities and categories.
+- More flexible notification options.
+- Improved scheduling and time validation.
+
+---
+
+*Built with Python 🐍*
